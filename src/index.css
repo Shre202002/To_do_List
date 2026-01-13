@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kanban Board Design System */
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.5rem;
+
+    /* Kanban Column Colors */
+    --kanban-todo: 199 89% 48%;
+    --kanban-todo-light: 199 89% 95%;
+    --kanban-progress: 25 95% 53%;
+    --kanban-progress-light: 25 95% 95%;
+    --kanban-done: 142 71% 45%;
+    --kanban-done-light: 142 71% 95%;
+
+    
+    /* Card Shadows */
+    --shadow-card: 0 2px 8px -2px hsl(220 20% 20% / 0.08), 0 4px 16px -4px hsl(220 20% 20% / 0.12);
+    --shadow-card-hover: 0 4px 12px -2px hsl(220 20% 20% / 0.12), 0 8px 24px -4px hsl(220 20% 20% / 0.16);
+    --shadow-card-dragging: 0 12px 32px -4px hsl(220 20% 20% / 0.2), 0 20px 48px -8px hsl(220 20% 20% / 0.24);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217 91% 60%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 213 27% 84%;
+
+    --kanban-todo: 199 89% 48%;
+    --kanban-todo-light: 199 50% 20%;
+    --kanban-progress: 25 95% 53%;
+    --kanban-progress-light: 25 50% 20%;
+    --kanban-done: 142 71% 45%;
+    --kanban-done-light: 142 40% 20%;
+
+    --shadow-card: 0 2px 8px -2px hsl(0 0% 0% / 0.3);
+    --shadow-card-hover: 0 4px 12px -2px hsl(0 0% 0% / 0.4);
+    --shadow-card-dragging: 0 12px 32px -4px hsl(0 0% 0% / 0.5);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224 76% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+@layer utilities {
+  .kanban-card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .kanban-card-shadow-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  
+  .kanban-card-shadow-dragging {
+    box-shadow: var(--shadow-card-dragging);
+  }
+}
